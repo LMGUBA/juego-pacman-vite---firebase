@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pacman 3D</title>
+  </head>
+  <body>
+    <div id="startScreen" class="start-screen">
+      <div class="start-content">
+        <h1 class="game-title">PACMAN 3D</h1>
+        <div class="player-input">
+          <label for="playerName">Ingresa tu nombre:</label>
+          <input type="text" id="playerName" maxlength="15" placeholder="Jugador" />
+        </div>
+        <button id="startBtn" class="start-btn">INICIAR JUEGO</button>
+        <div class="high-scores">
+          <h3>Mejores Puntajes</h3>
+          <div id="highScoresList"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="gameScreen" class="game-screen hidden">
+      <div class="hud">
+        <div class="stat">Jugador: <span id="playerDisplay"></span></div>
+        <div class="stat">Puntos: <span id="score">0</span></div>
+        <div class="stat">Vidas: <span id="lives">3</span></div>
+        <div class="stat">Nivel: <span id="level">1</span></div>
+        <div class="stat hint">WASD o flechas para moverte</div>
+        <button id="exitBtn" class="start-btn">SALIR</button>
+      </div>
+      <canvas id="scene"></canvas>
+      <div id="message" class="message hidden"></div>
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
+
+
+
+
